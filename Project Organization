@@ -1,0 +1,10 @@
+12. Project Organization
+
+* README.md – Research overview and documentation.
+* Literature_Review/ – Scientific articles and literature notes.
+* Climate_Data/ – Temperature and precipitation datasets.
+* Forest_Data/ – Forest cover and vegetation data.
+* Biodiversity_Data/ – Species occurrence and biodiversity records.
+* Scripts/ – Data analysis scripts.
+* Maps/ – Environmental maps.
+* Results/ – Graphs, tables, and research findings.
